@@ -55,7 +55,7 @@ const container = document.getElementById("cards-container");
 for (let i = 0; i < phones.length; i++) {
   container.innerHTML += `
     <div class="card" >
-      <img src="./assets/images/Rectangle.png" class="card-img-top" alt="product">
+      <img src="./assets/images/phone.png" class="card-img-top" alt="product">
       <div class="card-body">
         <h5 class="card-title fw-bold">${phones[i].name_phone}</h5>
         <p class="card-desc fw-bold">${phones[i].dec_phone}</p>
